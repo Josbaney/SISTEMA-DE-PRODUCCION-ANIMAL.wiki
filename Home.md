@@ -2,6 +2,7 @@
 
 Esta unidad sustentada en la teoría sistémica, responde a los requerimientos de seguridad agroalimentaria.
 
+![](https://github.com/Josbaney/SISTEMA-DE-PRODUCCION-ANIMAL/blob/master/IMAGES/Infografia-conejo-03.jpg)
 
 ***
 ## **INTRODUCCIÓN**
